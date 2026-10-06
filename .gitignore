@@ -4,3 +4,5 @@ __pycache__/
 generation/output/archive/
 generation/run_full.log
 analysis/figures/
+.venv/
+venv/

@@ -10,7 +10,7 @@ Rebuilds the deduplicated bags and the stratified 5-fold splits exactly as class
 Identical sequences produced by DIFFERENT models can occur on both sides. They carry no
 label information (the same input has different labels) and are only counted and reported.
 
-Usage: python verify_no_leakage.py [--configs 50,1 15,5]
+Usage: python verify_no_leakage.py [--configs 50,1 15,5 25,5]
 Writes results/leakage_check.json and exits with an error if check 1 or 2 fails.
 """
 import argparse
@@ -48,7 +48,7 @@ def check(df, max_len, bag_size, seed, folds=5):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--configs", nargs="+", default=["50,1", "15,5"])
+    ap.add_argument("--configs", nargs="+", default=["50,1", "15,5", "25,5"])
     a = ap.parse_args()
     df = load()
     rows = []

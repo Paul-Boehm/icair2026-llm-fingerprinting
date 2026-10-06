@@ -1,5 +1,45 @@
 [
  {
+  "max_len": 50,
+  "bag_size": 1,
+  "seed": 1000,
+  "n_bags": 8464,
+  "test_sequences": 8464,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 23
+ },
+ {
+  "max_len": 50,
+  "bag_size": 1,
+  "seed": 1001,
+  "n_bags": 8464,
+  "test_sequences": 8464,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 25
+ },
+ {
+  "max_len": 15,
+  "bag_size": 5,
+  "seed": 1000,
+  "n_bags": 1207,
+  "test_sequences": 6035,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 178
+ },
+ {
+  "max_len": 15,
+  "bag_size": 5,
+  "seed": 1001,
+  "n_bags": 1207,
+  "test_sequences": 6035,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 162
+ },
+ {
   "max_len": 25,
   "bag_size": 5,
   "seed": 1000,
