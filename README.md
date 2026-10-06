@@ -85,7 +85,8 @@ Adam (learning rate 0.001), batch size 16. The classification run of the LSTM ta
 
 ## License
 
-Not yet specified.
+Code: MIT License (`LICENSE`). Data (`generation/output/`, `legacy_2025/data/`, `analysis/results/`): CC BY 4.0 (`LICENSE-DATA.md`).
+The sequences are outputs of commercial model APIs, so the providers' terms of use also apply.
 
 ## Citation
 
