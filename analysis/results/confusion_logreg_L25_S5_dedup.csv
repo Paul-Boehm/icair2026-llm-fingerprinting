@@ -1,0 +1,12 @@
+,deepseek-flash,deepseek-v4-pro,gemini-3-flash-preview,gemini-3.8-flash,gpt-3.5-turbo-0125,gpt-5-2025-08-07,gpt-5-nano-2025-08-07,gpt-5.4,gpt-5.4-mini,gpt-5.4-nano,prng
+deepseek-flash,134,3,0,0,0,0,0,0,0,0,0
+deepseek-v4-pro,6,144,1,0,0,0,0,0,1,0,0
+gemini-3-flash-preview,0,0,159,0,0,0,0,0,0,0,0
+gemini-3.8-flash,0,0,1,145,0,0,0,0,0,0,0
+gpt-3.5-turbo-0125,1,0,0,0,146,0,0,0,0,0,13
+gpt-5-2025-08-07,0,0,0,0,0,159,0,0,0,0,0
+gpt-5-nano-2025-08-07,0,0,0,0,0,0,139,0,0,0,0
+gpt-5.4,0,0,0,0,0,0,0,79,0,0,0
+gpt-5.4-mini,0,0,0,0,0,0,0,0,65,0,0
+gpt-5.4-nano,0,0,0,0,0,0,0,0,0,157,0
+prng,0,0,0,0,10,0,0,0,0,0,150

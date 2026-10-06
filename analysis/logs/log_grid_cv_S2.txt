@@ -1,0 +1,12 @@
+<python>\site-packages\sklearn\model_selection\_split.py:812: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+  warnings.warn(
+{'max_len': 5, 'bag_size': 2, 'acc': 0.5957943925233645, 'f1_macro': 0.3543439401497499, 'n': 1284}
+{'max_len': 10, 'bag_size': 2, 'acc': 0.7331303906646373, 'f1_macro': 0.6211956668945906, 'n': 1971}
+{'max_len': 15, 'bag_size': 2, 'acc': 0.8629592850049652, 'f1_macro': 0.8580027919273459, 'n': 3021}
+{'max_len': 20, 'bag_size': 2, 'acc': 0.8740806119446897, 'f1_macro': 0.8709244066591125, 'n': 3399}
+{'max_len': 25, 'bag_size': 2, 'acc': 0.9087552742616034, 'f1_macro': 0.9125888382083879, 'n': 3792}
+{'max_len': 30, 'bag_size': 2, 'acc': 0.9113827349121467, 'f1_macro': 0.9122542456535129, 'n': 3927}
+{'max_len': 35, 'bag_size': 2, 'acc': 0.9063569682151589, 'f1_macro': 0.9081740118413194, 'n': 4090}
+{'max_len': 40, 'bag_size': 2, 'acc': 0.893210920512201, 'f1_macro': 0.8920977924191877, 'n': 4139}
+{'max_len': 45, 'bag_size': 2, 'acc': 0.8708452041785375, 'f1_macro': 0.8691613524737364, 'n': 4212}
+{'max_len': 50, 'bag_size': 2, 'acc': 0.8903073286052009, 'f1_macro': 0.8889351614705621, 'n': 4230}

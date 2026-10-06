@@ -1,0 +1,12 @@
+Model,Pref_number,Freq,Second_number,Second_freq,Seq_mean
+gpt-5.4-mini,7,99.50%,8,0.50%,5.5
+gpt-5.4-nano,7,76.63%,3,12.38%,5.5
+gemini-3.8-flash,7,75.25%,4,23.50%,5.5
+deepseek-v4-pro,7,51.63%,4,17.63%,5.5
+gpt-5-nano-2025-08-07,7,51.25%,3,45.38%,5.48
+gemini-3-flash-preview,7,48.50%,4,23.00%,5.5
+deepseek-v4.1-flash,7,42.38%,3,14.88%,5.5
+gpt-5.4,7,37.75%,8,14.38%,5.5
+gpt-5-2025-08-07,7,24.50%,6,20.25%,5.5
+gpt-3.5-turbo-0125,7,14.88%,8,14.38%,5.54
+PRNG,-,uniform,-,uniform,5.48

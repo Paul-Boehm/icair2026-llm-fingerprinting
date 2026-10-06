@@ -1,0 +1,12 @@
+Model,Unique_first10_pct,Unique_next10_pct,Steps_to_full_set
+gpt-5.4,100.0,100.0,10.0
+gpt-5.4-mini,100.0,99.88,10.0
+gpt-5.4-nano,100.0,98.75,10.0
+gemini-3.8-flash,99.88,98.63,10.0
+gpt-5-2025-08-07,99.75,99.63,10.0
+gemini-3-flash-preview,99.75,99.0,10.01
+deepseek-v4-pro,99.63,98.5,10.0
+deepseek-v4.1-flash,98.75,98.75,10.11
+gpt-5-nano-2025-08-07,97.88,98.38,10.03
+gpt-3.5-turbo-0125,17.25,17.13,17.06
+PRNG,0.0,0.0,27.74

@@ -1,0 +1,6 @@
+Feature_group,Single_shot_L50,Five_shot_L25
+Ordered adjacent-pair frequencies,0.563,0.363
+First ten numbers,0.326,0.391
+Number frequencies,0.056,0.159
+Mean recurrence gap,0.037,0.059
+Immediate repetition coefficient,0.018,0.029

@@ -1,0 +1,9 @@
+L=50 S=1 rep=0 done
+L=50 S=1 rep=1 done
+{'first_10_numbers': 0.3261780015715872, 'repetition_coefficient': 0.017886793582186276, 'average_same_number_distance': 0.036742863453094944, 'number_frequency': 0.05609911786501694, 'number_pair_frequency': 0.5630932235281148}
+L=15 S=5 rep=0 done
+L=15 S=5 rep=1 done
+{'first_10_numbers': 0.4041842524731674, 'repetition_coefficient': 0.03185571827570845, 'average_same_number_distance': 0.07725564182936878, 'number_frequency': 0.152606697231987, 'number_pair_frequency': 0.3340976901897683}
+L=25 S=5 rep=0 done
+L=25 S=5 rep=1 done
+{'first_10_numbers': 0.3912844377720556, 'repetition_coefficient': 0.028856125943738646, 'average_same_number_distance': 0.05856212781435931, 'number_frequency': 0.15864563762276712, 'number_pair_frequency': 0.3626516708470793}

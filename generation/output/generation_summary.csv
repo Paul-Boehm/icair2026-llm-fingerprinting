@@ -1,0 +1,12 @@
+model_name,total_attempts,valid,excluded,exclusion_rate_pct,avg_prompt_tokens,avg_completion_tokens,exclusion_reasons
+deepseek-flash,800,800,0,0.00,61.0,148.0,{}
+deepseek-v4-pro,800,800,0,0.00,60.0,148.0,{}
+gemini-3-flash-preview,800,800,0,0.00,60.0,153.0,{}
+gemini-3.8-flash,800,800,0,0.00,60.0,153.0,{}
+gpt-3.5-turbo-0125,2558,800,1758,68.73,63.0,144.0,"{'wrong_length_49': 1431, 'wrong_length_47': 12, 'wrong_length_51': 53, 'wrong_length_48': 261, 'wrong_length_52': 1}"
+gpt-5-2025-08-07,800,800,0,0.00,62.0,157.0,{}
+gpt-5-nano-2025-08-07,1412,800,612,43.34,62.0,125.3,"{'wrong_length_49': 393, 'wrong_length_48': 174, 'wrong_length_52': 5, 'wrong_length_51': 14, 'out_of_range': 1, 'wrong_length_47': 8, 'wrong_length_73': 1, 'wrong_length_56': 2, 'wrong_length_57': 1, 'wrong_length_94': 1, 'wrong_length_75': 2, 'wrong_length_84': 1, 'wrong_length_54': 1, 'wrong_length_91': 1, 'wrong_length_80': 1, 'wrong_length_61': 1, 'wrong_length_46': 1, 'wrong_length_64': 1, 'wrong_length_79': 1, 'wrong_length_77': 1, 'wrong_length_63': 1}"
+gpt-5.4,800,800,0,0.00,62.0,149.7,{}
+gpt-5.4-mini,800,800,0,0.00,62.0,151.3,{}
+gpt-5.4-nano,813,800,13,1.60,62.0,138.9,"{'wrong_length_60': 11, 'wrong_length_52': 1, 'wrong_length_55': 1}"
+prng,800,800,0,0.00,0.0,0.0,{}

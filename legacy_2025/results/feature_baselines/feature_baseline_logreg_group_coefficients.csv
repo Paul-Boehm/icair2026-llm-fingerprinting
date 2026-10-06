@@ -1,0 +1,11 @@
+max_len,bag_size,seed,feature_group,logreg_mean_abs_coefficient
+15,5,42,first_10_numbers,10.354267689755549
+15,5,42,number_pair_frequency,9.567242098038127
+15,5,42,number_frequency,1.2259452485922995
+15,5,42,average_same_number_distance,0.18445174090581629
+15,5,42,repetition_coefficient,0.10025137325251975
+50,1,42,number_pair_frequency,31.20247552642502
+50,1,42,first_10_numbers,24.92351995746249
+50,1,42,number_frequency,3.4773270386875073
+50,1,42,average_same_number_distance,1.89974160227342
+50,1,42,repetition_coefficient,0.29553017021179534

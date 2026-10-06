@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+generation/output/archive/
+generation/run_full.log
+analysis/figures/

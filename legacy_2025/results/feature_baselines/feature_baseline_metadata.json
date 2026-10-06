@@ -1,0 +1,29 @@
+{
+  "dataset": "P:\\Paper\\fingerprinting3\\external\\behavioralfingerprintingllms-CDF9\\sequences_df.csv",
+  "rows_after_filter": 8800,
+  "classes": [
+    "deepseek-chat-V3",
+    "deepseek-chat-V3.2",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-preview-05-20",
+    "gpt-3.5-turbo-0125",
+    "gpt-4.1",
+    "gpt-4.1-mini",
+    "gpt-4.1-nano",
+    "gpt-5-2025-08-07",
+    "gpt-5-nano-2025-08-07",
+    "prng"
+  ],
+  "features": {
+    "first_10_numbers": "one-hot encoding of each of the first ten positions over values 1-10",
+    "repetition_coefficient": "fraction of adjacent pairs x_i, x_{i+1} with identical values",
+    "average_same_number_distance": "mean recurrence gap: intervening tokens between consecutive occurrences of the same number",
+    "number_frequency": "relative unigram frequency for values 1-10",
+    "number_pair_frequency": "relative ordered adjacent-pair frequency for values 1-10 x 1-10"
+  },
+  "split": "train_test_split(test_size=0.2, random_state=seed, stratify=labels), matching the LSTM notebook",
+  "classifiers": {
+    "logistic_regression": "StandardScaler + LogisticRegression(max_iter=10000, solver='lbfgs')",
+    "random_forest": "RandomForestClassifier(n_estimators=500, max_features='sqrt')"
+  }
+}

@@ -1,0 +1,4 @@
+Configuration,Logistic_Reg,Random_Forest,LSTM
+"Single-shot, L = 50",0.806,0.826,0.814
+"Five-shot, L = 15",0.937,0.944,0.955
+"Five-shot, L = 25",0.972,0.967,0.972

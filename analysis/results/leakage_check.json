@@ -1,0 +1,22 @@
+[
+ {
+  "max_len": 25,
+  "bag_size": 5,
+  "seed": 1000,
+  "n_bags": 1513,
+  "test_sequences": 7565,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 37
+ },
+ {
+  "max_len": 25,
+  "bag_size": 5,
+  "seed": 1001,
+  "n_bags": 1513,
+  "test_sequences": 7565,
+  "shared_bags": 0,
+  "same_class_overlap": 0,
+  "cross_class_overlap": 42
+ }
+]
