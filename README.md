@@ -89,5 +89,5 @@ Code: MIT License (`LICENSE`). Data (`generation/output/`, `legacy_2025/data/`, 
 The sequences are outputs of commercial model APIs, so the providers' terms of use also apply.
 
 ## Citation
+Böhm, P., Opuszko, M. and Emde, S. (2026) 'Using behavioural AI to fingerprint large language models', *International Conference on AI Research*, 7(1), pp. 34–44. doi: 10.34190/icair.7.1.5580.
 
-Pending. The paper is under revision for ICAIR 2026; the citation will be added after publication.
